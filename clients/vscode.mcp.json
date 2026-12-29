@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "posthare": {
+      "type": "http",
+      "url": "https://posthare.com/mcp"
+    }
+  }
+}

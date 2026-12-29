@@ -1,0 +1,15 @@
+{
+  "name": "posthare",
+  "version": "1.0.0",
+  "description": "Plan, schedule and publish social media posts to 15 networks, check results, and reply to App Store and Google Play reviews.",
+  "author": { "name": "Posthare", "email": "support@posthare.com" },
+  "homepage": "https://posthare.com/ai/mcp",
+  "repository": "https://github.com/posthare/mcp-examples",
+  "license": "MIT",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://posthare.com/developers",
+  "supportUrl": "https://posthare.com/help",
+  "privacyPolicyUrl": "https://posthare.com/privacy",
+  "termsOfServiceUrl": "https://posthare.com/terms",
+  "keywords": ["social media", "scheduling", "marketing", "mcp"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "posthare",
+  "owner": {
+    "name": "Posthare",
+    "email": "support@posthare.com"
+  },
+  "plugins": [
+    {
+      "name": "posthare",
+      "source": "./",
+      "description": "Schedule and publish social media posts with Posthare"
+    }
+  ],
+  "metadata": {
+    "description": "Posthare: schedule and publish social media posts from your AI assistant"
+  }
+}

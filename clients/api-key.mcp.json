@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "posthare": {
+      "type": "http",
+      "url": "https://posthare.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${POSTHARE_API_KEY}"
+      }
+    }
+  }
+}
