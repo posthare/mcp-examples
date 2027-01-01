@@ -7,6 +7,8 @@ Use [Posthare](https://posthare.com/ai/mcp?utm_source=github&utm_medium=reposito
 - **Tools:** 35 ([list below](#tools))
 - **Official MCP Registry:** `com.posthare/mcp`
 
+[Watch a short demo (21 seconds)](https://youtu.be/Yjqhra981xU): Claude schedules a post, a mistake is corrected, and later it tells you what failed.
+
 You need a Posthare account. MCP is part of every plan, including the 7-day trial (a card is required).
 
 ## Connect
