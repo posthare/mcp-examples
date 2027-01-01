@@ -44,6 +44,8 @@ gemini extensions install https://github.com/posthare/mcp-examples
 
 > List my connected accounts and show my next three free posting times.
 
+A whole conversation with Claude, including a mistake it made: [How to schedule social media posts from Claude using MCP](https://posthare.com/blog/schedule-posts-from-claude-with-mcp?utm_source=github&utm_medium=repository&utm_campaign=posthare_global_launch_2026&utm_content=mcp-examples).
+
 ## Check the connection from a script
 
 ```bash
