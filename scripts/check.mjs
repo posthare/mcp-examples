@@ -12,4 +12,9 @@ assert.equal(read('gemini-extension.json').mcpServers.posthare.httpUrl, server);
 const versions = ['.claude-plugin/plugin.json', '.cursor-plugin/plugin.json', 'gemini-extension.json'].map((path) => read(path).version);
 assert.equal(new Set(versions).size, 1, 'versions differ');
 assert.equal(read('.claude-plugin/marketplace.json').plugins[0].name, read('.claude-plugin/plugin.json').name);
+// claude-plugin/ is the package for Claude's plugin directory. It holds copies, because the directory does not accept links between folders.
+for (const path of ['.mcp.json', 'skills/social-posts/SKILL.md', 'LICENSE']) {
+  const text = (file) => readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
+  assert.equal(text(`claude-plugin/${path}`), text(path), `claude-plugin/${path} differs`);
+}
 console.log('ok');
